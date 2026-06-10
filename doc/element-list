@@ -1,0 +1,8 @@
+com.scim.tfg
+com.scim.tfg.config
+com.scim.tfg.controller
+com.scim.tfg.entities
+com.scim.tfg.repository
+com.scim.tfg.scimAdapter
+com.scim.tfg.scimResources
+com.scim.tfg.service
